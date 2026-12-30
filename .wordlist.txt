@@ -12,3 +12,9 @@ Urho
 codecov
 io
 macroevolution
+CI
+GoatCounter
+Zensical
+ID
+GPL
+RosindellEtAl2015
